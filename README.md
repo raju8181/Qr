@@ -1,0 +1,2 @@
+# Qr
+batch sticker scanner 
